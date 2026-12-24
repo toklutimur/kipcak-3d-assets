@@ -28,10 +28,11 @@ Kıpçak Survivors, üzerinde çalıştığım bir atlı okçu oyunu. Bu repoda 
 ## Kullanım
 
 - **GLB:** Blender, Godot, Three.js ve benzerleri için. Setlerin çoğunda **FBX** de var.
-- **Blender:** Kaynak dosyalar [`blender/`](blender) klasöründe.
+- **Blender:** Çoğu modelin kaynak dosyası [`blender/`](blender) klasöründe.
 - **Dokular ayrı durabilir:** `glb/` ile yanındaki `dokular/` klasörünü birlikte taşıyın, yoksa atlı da at da bembeyaz kalır.
 - **Aynı dosyada birkaç hâl olabilir:** Balbalların aşınmış hâli ve Bizanslıların LOD'ları ana modelle aynı GLB'de durur. Kullanmadığınızı gizleyin.
 - **Yoldaş okçunun klibi yok:** `rider.glb` ile aynı iskeleti kullanır, kliplerini ondan ödünç alır.
+- **Geriye atış:** Nişan klipleri yana bakar. Görsellerdeki geriye dönüş, gövde kemiklerini ayrıca çevirerek yapıldı; oyun da bunu kodla yapıyor.
 
 ## Nasıl yapıldı?
 
@@ -56,10 +57,11 @@ Kıpçak Survivors is a horse-archer game I'm working on. This repo holds its 3D
 | **[Bows](yaylar)** | Four Turkic composite bows, 720-792 triangles, 6 clips each; the string really draws |
 | **[Environment](cevre/glb)** | Ox cart, fences, trees, haystack, jar and more |
 
-- **GLB** everywhere, **FBX** for most sets, Blender sources in [`blender/`](blender).
+- **GLB** everywhere, **FBX** for most sets, Blender sources for most models in [`blender/`](blender).
 - Keep each `glb/` folder next to its `dokular/` (textures) folder, or everything turns white.
 - Weathered statues and Byzantine LODs share a GLB with the main model; hide what you don't need.
 - The companion archer has no clips of its own; it shares the skeleton of `rider.glb` and borrows its clips.
+- The aiming clips point sideways. For the backward shot in the pictures, the torso bones are turned separately; the game does the same in code.
 
 Made with Claude in Blender. I checked historical sources, but these are game models, not museum replicas: some colours and details are interpretation.
 
