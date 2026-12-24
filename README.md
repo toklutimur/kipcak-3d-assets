@@ -40,7 +40,7 @@ Modelleri Claude ile, Blender'da ürettim. Tarihî kaynaklara baktım ama bunlar
 
 ## Telif hakkı
 
-© 2026 Fırat Tekmanlı. Tüm hakları saklıdır. İnceleyebilirsiniz; kullanmak, değiştirmek veya paylaşmak için [önce izin isteyin](https://github.com/toklutimur/kipcak-3d-assets/issues). Ayrıntı: [COPYRIGHT.md](COPYRIGHT.md).
+© 2026 Fırat Tekmanlı. Tüm hakları saklıdır. İnceleyebilirsiniz; kullanmak, değiştirmek veya paylaşmak için [önce izin isteyin](https://github.com/toklutimur/kipchak-3d-assets/issues). Ayrıntı: [COPYRIGHT.md](COPYRIGHT.md).
 
 ---
 
@@ -67,4 +67,4 @@ Kipchak Survivors is a horse-archer game I'm working on. This repo holds its 3D 
 
 Made with Claude in Blender. I checked historical sources, but these are game models, not museum replicas: some colours and details are interpretation.
 
-© 2026 Fırat Tekmanlı. All rights reserved. Feel free to look around; to use, modify or share anything, [ask first](https://github.com/toklutimur/kipcak-3d-assets/issues). Details: [COPYRIGHT.md](COPYRIGHT.md).
+© 2026 Fırat Tekmanlı. All rights reserved. Feel free to look around; to use, modify or share anything, [ask first](https://github.com/toklutimur/kipchak-3d-assets/issues). Details: [COPYRIGHT.md](COPYRIGHT.md).
