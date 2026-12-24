@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="gorseller/kapak.jpg" alt="Kıpçak Survivors: dörtnala giderken geriye ok atan Kıpçak atlısı, arkasında yurtlar, balbal, dikili taş ve Bizans süvarileri" width="100%">
+  <img src="gorseller/kapak.jpg" alt="Kipchak Survivors: dörtnala giderken geriye ok atan Kıpçak atlısı, arkasında yurtlar, balbal, dikili taş ve Bizans süvarileri" width="100%">
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
   <a href="#ne-var">Ne var?</a> · <a href="#kullanım">Kullanım</a> · <a href="#english">English</a>
 </p>
 
-Kıpçak Survivors, üzerinde çalıştığım bir atlı okçu oyunu. Bu repoda oyunun 3D modelleri var: Kıpçak okçusu, atı, yurdu, dikili taşları ve peşindeki Bizanslılar. Hepsi low-poly, çoğu oyuna hazır.
+Kipchak Survivors, üzerinde çalıştığım bir atlı okçu oyunu. Bu repoda oyunun 3D modelleri var: Kıpçak okçusu, atı, yurdu, dikili taşları ve peşindeki Bizanslılar. Hepsi low-poly, çoğu oyuna hazır.
 
 <p align="center">
   <img src="gorseller/dortnal.gif" alt="Dörtnala giderken geriye nişan alan atlı okçu" width="560"><br>
@@ -38,7 +38,9 @@ Kıpçak Survivors, üzerinde çalıştığım bir atlı okçu oyunu. Bu repoda 
 
 Modelleri Claude ile, Blender'da ürettim. Tarihî kaynaklara baktım ama bunlar oyun modeli, müze kopyası değil: renklerin ve ayrıntıların bir kısmı yorum.
 
-Lisansı henüz seçmedim. Kullanmak isterseniz [bir issue açın](https://github.com/toklutimur/kipcak-3d-assets/issues), konuşalım.
+## Telif hakkı
+
+© 2026 Fırat Tekmanlı. Tüm hakları saklıdır. İnceleyebilirsiniz; kullanmak, değiştirmek veya paylaşmak için [önce izin isteyin](https://github.com/toklutimur/kipcak-3d-assets/issues). Ayrıntı: [COPYRIGHT.md](COPYRIGHT.md).
 
 ---
 
@@ -46,7 +48,7 @@ Lisansı henüz seçmedim. Kullanmak isterseniz [bir issue açın](https://githu
 
 **The steppe, packed into 88 GLB files. Horse smell not included.**
 
-Kıpçak Survivors is a horse-archer game I'm working on. This repo holds its 3D models: the Kipchak archer, the horse, the yurts, the standing stones and the Byzantines in pursuit. All low-poly, most of them game-ready.
+Kipchak Survivors is a horse-archer game I'm working on. This repo holds its 3D models: the Kipchak archer, the horse, the yurts, the standing stones and the Byzantines in pursuit. All low-poly, most of them game-ready.
 
 | Set | What's inside |
 |---|---|
@@ -65,4 +67,4 @@ Kıpçak Survivors is a horse-archer game I'm working on. This repo holds its 3D
 
 Made with Claude in Blender. I checked historical sources, but these are game models, not museum replicas: some colours and details are interpretation.
 
-I haven't picked a licence yet. If you'd like to use something, [open an issue](https://github.com/toklutimur/kipcak-3d-assets/issues).
+© 2026 Fırat Tekmanlı. All rights reserved. Feel free to look around; to use, modify or share anything, [ask first](https://github.com/toklutimur/kipcak-3d-assets/issues). Details: [COPYRIGHT.md](COPYRIGHT.md).
